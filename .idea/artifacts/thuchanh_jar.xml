@@ -1,0 +1,8 @@
+<component name="ArtifactManager">
+  <artifact type="jar" name="thuchanh:jar">
+    <output-path>$PROJECT_DIR$/out/artifacts/thuchanh_jar</output-path>
+    <root id="archive" name="thuchanh.jar">
+      <element id="module-output" name="thuchanh" />
+    </root>
+  </artifact>
+</component>

@@ -1,0 +1,8 @@
+<component name="ArtifactManager">
+  <artifact type="jar" name="GiaiPhuongTrinhBac2.jar">
+    <output-path>$PROJECT_DIR$/out/artifacts/GiaiPhuongTrinhBac2_jar</output-path>
+    <root id="archive" name="GiaiPhuongTrinhBac2.jar">
+      <element id="module-output" name="GiaiPhuongTrinhBac2" />
+    </root>
+  </artifact>
+</component>

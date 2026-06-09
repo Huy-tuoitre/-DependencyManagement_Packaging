@@ -1,0 +1,9 @@
+<component name="libraryTable">
+  <library name="thuchanh">
+    <CLASSES>
+      <root url="jar://$PROJECT_DIR$/../thuchanh/out/artifacts/thuchanh_jar/thuchanh.jar!/" />
+    </CLASSES>
+    <JAVADOC />
+    <SOURCES />
+  </library>
+</component>
